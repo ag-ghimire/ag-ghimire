@@ -2,7 +2,7 @@
 
 Software engineer based in the **USA**, focused on **C# / .NET** backend systems, modular architecture, and cloud-native delivery.
 
-I work mostly in **private repositories**. This profile summarizes my **stack and experience** — not a catalog of links or source code.
+I work mostly in **private repositories**. This profile summarizes my **stack and experience** not a catalog of links or source code.
 
 ---
 
