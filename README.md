@@ -32,22 +32,22 @@ I work mostly in **private repositories**. This profile summarizes my **stack an
 
 ### Frontend & UI
 
-- **Angular** — SPA structure, components, services, routing, and API integration
-- **React** — component-based UIs, hooks/state, props, and REST/JSON API consumption
-- **TypeScript / JavaScript** — typed frontends, DOM logic, fetch/API clients, interactive UIs
-- **HTML / CSS** — semantic markup, responsive layouts, custom styling, CSS-driven design (e.g. danizta)
-- **Bootstrap** — rapid UI layout and components on Razor and static sites
-- **ASP.NET Core Razor Pages** — server-rendered UIs wired to backend APIs and forms
-- **Full-stack delivery** — own features end-to-end from UI through API to data layer
-- **Static & hosted frontends** — GitHub Pages, lightweight sites without heavy frameworks
+- **Angular**  SPA structure, components, services, routing, and API integration
+- **React**  component-based UIs, hooks/state, props, and REST/JSON API consumption
+- **TypeScript / JavaScript**  typed frontends, DOM logic, fetch/API clients, interactive UIs
+- **HTML / CSS**  semantic markup, responsive layouts, custom styling, CSS-driven design (e.g. danizta)
+- **Bootstrap**  rapid UI layout and components on Razor and static sites
+- **ASP.NET Core Razor Pages**  server-rendered UIs wired to backend APIs and forms
+- **Full-stack delivery**  own features end-to-end from UI through API to data layer
+- **Static & hosted frontends**  GitHub Pages, lightweight sites without heavy frameworks
 
 **Frontend-heavy repos:** danizta · RedApi.UI · TextPinch · zagir (Razor + Bootstrap) · azure-ims-app (Razor + Bootstrap)
 
 ### Python
 
-- **Scripting & automation** — utilities, glue code, and workflow automation
-- **Services & integration** — Python APIs and tools alongside .NET backends
-- **Data & research** — analysis, spikes, and experimentation (e.g. tech-research, coursework)
+- **Scripting & automation**  utilities, glue code, and workflow automation
+- **Services & integration**  Python APIs and tools alongside .NET backends
+- **Data & research**  analysis, spikes, and experimentation (e.g. tech-research, coursework)
 
 ### Backend & .NET
 
