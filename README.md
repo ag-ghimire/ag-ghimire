@@ -1,6 +1,6 @@
 # Avinash Ghimire
 
-Software engineer based in the **USA** — **full-stack** developer across **.NET**, **Angular / React**, **Python**, and cloud platforms.
+Software engineer based in the **USA**  **full-stack** developer across **.NET**, **Angular / React**, **Python**, and cloud platforms.
 
 I work mostly in **private repositories**. This profile summarizes my **stack and experience** not a catalog of links or source code.
 
