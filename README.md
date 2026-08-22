@@ -2,7 +2,7 @@
 
 Software engineer based in the **USA**, focused on building reliable backend and full-stack applications on the **Microsoft stack** and cloud platforms.
 
-I work mostly in **private repositories**. This profile is a brief introduction to my background — not a list of active projects.
+I work mostly in **private repositories**. This profile is a brief introduction to my background  not a list of active projects.
 
 ---
 
