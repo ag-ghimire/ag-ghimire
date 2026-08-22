@@ -7,7 +7,10 @@ Descriptions for profile use. **No links** — code stays in GitHub repos (publi
 ## .NET & distributed systems
 
 ### ModularMonolitic *(public)*
-Modular monolith in **C# / ASP.NET Core** — separate bounded contexts and infrastructure per module within a single deployable solution. Focus: structure and maintainability before splitting into microservices.
+Modular monolith in **.NET 10** and **FastEndpoints** — bounded contexts in a single ASP.NET Core solution.
+
+### zagir *(private)*
+**Interview coach** — .NET 10, Razor Pages, EF Core (SQLite), **OpenAI** + **Ollama**, Docker Compose.
 
 ### dotnet-kafka-Ims *(public)*
 **Kafka** integration with **.NET 7** — producers, consumers, and message-driven workflows in an inventory-style domain. Focus: async messaging patterns and service decoupling.
