@@ -1,6 +1,6 @@
 # Avinash Ghimire
 
-Software engineer based in the **USA**, focused on **C# / .NET** backend systems, modular architecture, and cloud-native delivery.
+Software engineer based in the **USA** — **full-stack** developer across **.NET**, **Angular / React**, **Python**, and cloud platforms.
 
 I work mostly in **private repositories**. This profile summarizes my **stack and experience** not a catalog of links or source code.
 
@@ -8,17 +8,19 @@ I work mostly in **private repositories**. This profile summarizes my **stack an
 
 ## Tech stack
 
-*Derived from my repositories — languages, frameworks, and tools I actually use in code.*
+*Derived from my repositories and production experience.*
 
 | Area | Technologies |
 |------|----------------|
-| **Languages** | C#, TypeScript, JavaScript, HTML/CSS, SQL, Java *(learning)* |
-| **.NET** | .NET 7–10, ASP.NET Core (REST, Minimal APIs, Razor Pages, OpenAPI) |
+| **Frontend** | **Angular**, **React**, **TypeScript**, JavaScript, HTML5, CSS3, Bootstrap, Razor Pages |
+| **UI patterns** | Component-based SPAs (Angular, React), server-rendered Razor UIs, responsive layouts, static sites |
+| **Languages** | C#, **Python**, TypeScript, JavaScript, HTML/CSS, SQL, Java *(learning)* |
+| **Python** | Scripting, automation, API/services, data-oriented tooling, integration with .NET systems |
+| **.NET backend** | .NET 7–10, ASP.NET Core (REST, Minimal APIs, Razor Pages, OpenAPI) |
 | **Architecture** | Modular monoliths, event sourcing (Marten), virtual actors (Orleans), .NET Aspire |
 | **APIs & libraries** | FastEndpoints, Entity Framework Core, FluentValidation, ASP.NET Identity + JWT |
 | **Data** | PostgreSQL, SQLite, Redis, Azure Cosmos DB, Marten event store |
 | **Messaging** | Apache Kafka (Confluent), AWS SQS / SNS, Orleans grain messaging |
-| **Frontend** | Razor Pages, Bootstrap, vanilla JavaScript, static HTML/CSS, TypeScript |
 | **Cloud** | Azure (App Service, Cosmos DB, DevOps Pipelines), AWS, GitHub Pages |
 | **AI** | OpenAI API, Ollama (local LLM) |
 | **Observability** | OpenTelemetry, Serilog, Seq, Jaeger |
@@ -28,57 +30,72 @@ I work mostly in **private repositories**. This profile summarizes my **stack an
 
 ## Skills
 
-**Backend & .NET**
+### Frontend & UI
+
+- **Angular** — SPA structure, components, services, routing, and API integration
+- **React** — component-based UIs, hooks/state, props, and REST/JSON API consumption
+- **TypeScript / JavaScript** — typed frontends, DOM logic, fetch/API clients, interactive UIs
+- **HTML / CSS** — semantic markup, responsive layouts, custom styling, CSS-driven design (e.g. danizta)
+- **Bootstrap** — rapid UI layout and components on Razor and static sites
+- **ASP.NET Core Razor Pages** — server-rendered UIs wired to backend APIs and forms
+- **Full-stack delivery** — own features end-to-end from UI through API to data layer
+- **Static & hosted frontends** — GitHub Pages, lightweight sites without heavy frameworks
+
+**Frontend-heavy repos:** danizta · RedApi.UI · TextPinch · zagir (Razor + Bootstrap) · azure-ims-app (Razor + Bootstrap)
+
+### Python
+
+- **Scripting & automation** — utilities, glue code, and workflow automation
+- **Services & integration** — Python APIs and tools alongside .NET backends
+- **Data & research** — analysis, spikes, and experimentation (e.g. tech-research, coursework)
+
+### Backend & .NET
+
 - Modular monolith and multi-project solution design (FastEndpoints, EF Core, Identity)
 - Distributed apps with **.NET Aspire**, **Orleans**, and **Marten** (events + projections)
 - REST and minimal APIs, validation, auth (JWT), and integration testing (Testcontainers, xUnit)
 
-**Data & messaging**
-- PostgreSQL and SQLite with EF Core; document/event storage with Marten and Cosmos DB
-- Kafka producers/consumers; AWS queue and notification patterns (SQS / SNS)
-- Redis for caching, clustering, and infrastructure workloads
+### Data, messaging & cloud
 
-**Cloud & delivery**
-- Azure and AWS deployments; containerized local dev with Docker Compose
-- CI with Azure Pipelines; structured logging and tracing (Serilog, OpenTelemetry)
+- PostgreSQL, SQLite, EF Core, Marten, Cosmos DB · Kafka, SQS/SNS · Redis
+- Azure and AWS deployments · Docker Compose · Serilog, OpenTelemetry
 
-**Full stack & AI**
-- Razor Pages and lightweight web UIs (Bootstrap, TypeScript)
-- LLM-backed features via OpenAI and Ollama (RAG-style app patterns)
+### AI-integrated UI
+
+- LLM-backed user experiences (OpenAI, Ollama) with Razor frontends — zagir interview coach
 
 ---
 
 ## Core repositories *(overview)*
 
-Short descriptions only — **no links or code**. Public and private work summarized at a high level.
+Short descriptions only — **no links or code**.
 
-### .NET & distributed systems
+### Frontend & full-stack UI
 | | |
 |---|---|
-| **ModularMonolitic** | Modular monolith — .NET 10, FastEndpoints, bounded contexts |
-| **dotnet-kafka-Ims** | Kafka + .NET 7 — Confluent client, EF Core, Azure Pipelines |
-| **azure-ims-app** | Azure-oriented IMS app — ASP.NET Core Razor Pages, Bootstrap |
+| **danizta** | Custom **HTML/CSS/JS** site — layout, styling, client-side logic, GitHub Pages |
+| **RedApi.UI** *(private)* | **TypeScript** frontend for habit-tracker — API-driven UI |
+| **TextPinch** *(private)* | **TypeScript** browser tooling and web UI |
+| **zagir** *(private)* | Full-stack interview coach — **Razor Pages**, Bootstrap 5, custom CSS, OpenAI/Ollama |
+| **azure-ims-app** | **Razor Pages** + Bootstrap/jQuery — Azure-hosted web application |
+| **avinash2048** | Browser **JavaScript** game — DOM state and UI updates |
+
+### Backend & distributed systems
+| | |
+|---|---|
+| **ModularMonolitic** | Modular monolith — .NET 10, FastEndpoints |
+| **dotnet-kafka-Ims** | Kafka + .NET 7, EF Core, Azure Pipelines |
 | **Distributed workflow platform** *(private)* | .NET Aspire, Orleans, Marten, PostgreSQL, Redis |
-| **Yak-Yeti** *(private)* | Modular monolith template — EF Core, Identity, JWT, Serilog, Testcontainers |
-| **zagir** *(private)* | Interview coach app — .NET 10, Razor Pages, EF Core, OpenAI, Ollama, Docker |
-| **RestApiWithCosmosDB** *(private)* | REST API with Azure Cosmos DB |
-| **RedApi / RedApi.UI** *(private)* | Habit tracker — .NET API and TypeScript UI |
+| **Yak-Yeti** *(private)* | Modular monolith — EF Core, Identity, JWT, Testcontainers |
+| **RestApiWithCosmosDB** *(private)* | REST API + Azure Cosmos DB |
+| **RedApi** *(private)* | .NET API backing RedApi.UI |
 
-### Cloud & messaging
+### Cloud, messaging & research
 | | |
 |---|---|
-| **AWS_SQS_SNS** *(private)* | AWS SQS and SNS integration patterns |
+| **AWS_SQS_SNS** *(private)* | AWS SQS / SNS patterns |
 | **cloudfly-backend** *(private)* | Node/JavaScript backend |
-
-### Frontend & other
-| | |
-|---|---|
-| **danizta** | Static web app — HTML, CSS, JavaScript, GitHub Pages |
-| **TextPinch** *(private)* | TypeScript web tooling |
-| **avinash2048** | Browser-based 2048 game |
-
-### Research & learning *(private)*
-**tech-research** — architecture spikes · **Algo** / **BDT / BDTCS523** — Java algorithms & big data coursework
+| **tech-research** *(private)* | Architecture spikes · **Algo** / **BDT** — Java coursework |
 
 ---
 
@@ -96,4 +113,4 @@ Short descriptions only — **no links or code**. Public and private work summar
 <!-- Replace with your LinkedIn URL when ready -->
 <!-- [LinkedIn](YOUR_LINKEDIN_URL) -->
 
-*Open to conversations about .NET, distributed systems, and cloud architecture.*
+*Open to conversations about .NET, React, Angular, Python, and full-stack delivery.*
