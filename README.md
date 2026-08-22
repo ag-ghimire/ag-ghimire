@@ -68,25 +68,25 @@ I work mostly in **private repositories**. This profile summarizes my **stack an
 
 ## Core repositories *(overview)*
 
-Short descriptions only — **no links or code**.
+Short descriptions only **no links or code**.
 
 ### Frontend & full-stack UI
 | | |
 |---|---|
-| **danizta** | Custom **HTML/CSS/JS** site — layout, styling, client-side logic, GitHub Pages |
-| **RedApi.UI** *(private)* | **TypeScript** frontend for habit-tracker — API-driven UI |
+| **danizta** | Custom **HTML/CSS/JS** site  layout, styling, client-side logic, GitHub Pages |
+| **RedApi.UI** *(private)* | **TypeScript** frontend for habit-tracker  API-driven UI |
 | **TextPinch** *(private)* | **TypeScript** browser tooling and web UI |
-| **zagir** *(private)* | Full-stack interview coach — **Razor Pages**, Bootstrap 5, custom CSS, OpenAI/Ollama |
-| **azure-ims-app** | **Razor Pages** + Bootstrap/jQuery — Azure-hosted web application |
+| **zagir** *(private)* | Full-stack interview coach  **Razor Pages**, Bootstrap 5, custom CSS, OpenAI/Ollama |
+| **azure-ims-app** | **Razor Pages** + Bootstrap/jQuery  Azure-hosted web application |
 | **avinash2048** | Browser **JavaScript** game — DOM state and UI updates |
 
 ### Backend & distributed systems
 | | |
 |---|---|
-| **ModularMonolitic** | Modular monolith — .NET 10, FastEndpoints |
+| **ModularMonolitic** | Modular monolith , .NET 10, FastEndpoints |
 | **dotnet-kafka-Ims** | Kafka + .NET 7, EF Core, Azure Pipelines |
 | **Distributed workflow platform** *(private)* | .NET Aspire, Orleans, Marten, PostgreSQL, Redis |
-| **Yak-Yeti** *(private)* | Modular monolith — EF Core, Identity, JWT, Testcontainers |
+| **Yak-Yeti** *(private)* | Modular monolith , EF Core, Identity, JWT, Testcontainers |
 | **RestApiWithCosmosDB** *(private)* | REST API + Azure Cosmos DB |
 | **RedApi** *(private)* | .NET API backing RedApi.UI |
 
