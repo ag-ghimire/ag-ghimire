@@ -68,7 +68,6 @@ I work mostly in **private repositories**. This profile summarizes my **stack an
 
 ## Core repositories *(overview)*
 
-Short descriptions only **no links or code**.
 
 ### Frontend & full-stack UI
 | | |
